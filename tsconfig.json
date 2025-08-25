@@ -7,12 +7,12 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "target": "esnext",
-    "module": "esnext",
-    "moduleResolution": "Bundler",
+    "target": "ES2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     "types": [],
     // For nodejs:
-    // "lib": ["esnext"],
+    "lib": ["ES2023"],
     // "types": ["node"],
     // and npm install -D @types/node
 
@@ -40,6 +40,6 @@
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "skipLibCheck": true,
+    "skipLibCheck": true
   }
 }
